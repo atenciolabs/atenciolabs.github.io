@@ -17,6 +17,9 @@
         strong { color: #1a1a2e; }
         .highlight-box { background: #f0f0f5; border-left: 4px solid #8a2be2; padding: 15px; margin: 20px 0; border-radius: 4px; }
         footer { margin-top: 50px; font-size: 0.85em; color: #777; border-top: 2px solid #ddd; padding-top: 20px; }
+        .lang-nav { display: flex; gap: 16px; justify-content: flex-end; font-size: 0.9em; margin-bottom: 10px; }
+        .lang-nav a { font-weight: 600; }
+        .lang-sep { border: none; border-top: 2px solid #ddd; margin: 50px 0 30px; }
         @media (max-width: 768px) {
             body { padding: 10px; }
             .container { padding: 20px; }
@@ -25,15 +28,22 @@
 </head>
 <body>
     <div class="container">
+        <nav class="lang-nav">
+            <a href="#pt">🇧🇷 Português</a>
+            <a href="#en">🇺🇸 English</a>
+        </nav>
+
+        <!-- ===================== PORTUGUÊS ===================== -->
+        <section id="pt" lang="pt-BR">
         <h1>Política de Privacidade</h1>
-        <p><strong>Última atualização:</strong> Janeiro de 2026</p>
-        
+        <p><strong>Última atualização:</strong> Novembro de 2026</p>
+
         <p>A sua privacidade é importante para nós. É política do <strong>Atencio Labs</strong> respeitar a sua privacidade em relação a qualquer informação sua que possamos coletar através do nosso site <a href="https://atenciolabs.com">atenciolabs.com</a>, nossos aplicativos e jogos disponíveis nas lojas de aplicativos (Google Play Store e Apple App Store), e outros serviços que operamos.</p>
 
         <p>Esta política de privacidade descreve como coletamos, usamos, armazenamos e protegemos suas informações pessoais, em conformidade com a <strong>Lei Geral de Proteção de Dados (LGPD - Lei nº 13.709/2018)</strong> e demais legislações aplicáveis.</p>
 
         <h2>1. Informações que Coletamos</h2>
-        
+
         <h3>1.1. Informações Coletadas em Nossos Sites</h3>
         <p>Quando você visita nosso site, podemos coletar as seguintes informações:</p>
         <ul>
@@ -45,15 +55,23 @@
         <h3>1.2. Informações Coletadas em Nossos Aplicativos Mobile</h3>
         <p>Quando você utiliza nossos aplicativos e jogos disponíveis nas lojas de aplicativos, podemos coletar:</p>
         <ul>
-            <li><strong>Identificadores do dispositivo:</strong> ID do dispositivo, ID da publicidade (IDFA para iOS, GAID para Android).</li>
+            <li><strong>Identificadores do dispositivo:</strong> ID do dispositivo, ID da publicidade (IDFA para iOS, GAID para Android), app set ID.</li>
             <li><strong>Informações técnicas:</strong> Modelo do dispositivo, sistema operacional, versão do aplicativo, idioma, fuso horário.</li>
             <li><strong>Dados de uso:</strong> Pontuações, níveis alcançados, tempo de jogo, funcionalidades utilizadas, progresso no jogo.</li>
             <li><strong>Dados de performance:</strong> Informações sobre crashes, erros e desempenho do aplicativo.</li>
+            <li><strong>Localização aproximada:</strong> Estimada a partir do endereço IP pelos SDKs de anúncios e análise.</li>
             <li><strong>Permissões do dispositivo:</strong> Solicitamos apenas as permissões necessárias para o funcionamento do aplicativo. Você pode gerenciar essas permissões nas configurações do seu dispositivo.</li>
         </ul>
 
+        <p>Nossos jogos utilizam especificamente os seguintes SDKs do Google, que coletam e compartilham dados conforme as políticas dos respectivos serviços:</p>
+        <ul>
+            <li><strong>Google Mobile Ads SDK / AdMob:</strong> exibição de anúncios — coleta e compartilha ID de publicidade, endereço IP, interações com anúncios e informações de diagnóstico, conforme o <a href="https://developers.google.com/admob/android/play-data-disclosure" target="_blank" rel="noopener noreferrer">disclosure oficial do SDK</a>;</li>
+            <li><strong>Google Analytics for Firebase:</strong> estatísticas anônimas de uso (telas visitadas, sessões, eventos de jogo e eventos de compra no app), conforme o <a href="https://support.google.com/analytics/answer/11582702" target="_blank" rel="noopener noreferrer">disclosure oficial</a>;</li>
+            <li><strong>Google Play Billing:</strong> processamento de compras no aplicativo — dados de pagamento (cartão, dados bancários) são tratados integralmente pelo Google Play e nunca chegam até nós.</li>
+        </ul>
+
         <div class="highlight-box">
-            <strong>Importante:</strong> Nossos aplicativos não coletam informações sensíveis como localização GPS em tempo real, contatos, mensagens ou fotos sem seu consentimento explícito. Coletamos apenas dados necessários para fornecer e melhorar nossos serviços.
+            <strong>Importante:</strong> Nossos aplicativos não coletam informações sensíveis como localização GPS em tempo real, contatos, mensagens ou fotos sem seu consentimento explícito. Não exigimos criação de conta nem coletamos nome ou e-mail dentro dos jogos. O progresso e as configurações ficam salvos apenas no seu aparelho.
         </div>
 
         <h2>2. Finalidade da Coleta e Uso dos Dados</h2>
@@ -62,7 +80,7 @@
             <li><strong>Prestação de serviços:</strong> Fornecer, manter e melhorar nossos sites, aplicativos e jogos.</li>
             <li><strong>Personalização:</strong> Adaptar o conteúdo e a experiência de acordo com suas preferências.</li>
             <li><strong>Análise e estatísticas:</strong> Entender como nossos serviços são utilizados para melhorar funcionalidades e corrigir problemas.</li>
-            <li><strong>Publicidade:</strong> Exibir anúncios relevantes através do Google AdSense e outras redes publicitárias.</li>
+            <li><strong>Publicidade:</strong> Exibir anúncios relevantes através do Google AdSense, Google AdMob e outras redes publicitárias.</li>
             <li><strong>Comunicação:</strong> Responder a suas solicitações, dúvidas e fornecer suporte ao cliente.</li>
             <li><strong>Segurança:</strong> Prevenir fraudes, abusos e garantir a segurança dos nossos serviços.</li>
             <li><strong>Conformidade legal:</strong> Cumprir obrigações legais e regulatórias aplicáveis.</li>
@@ -78,7 +96,7 @@
         </ul>
 
         <h2>4. Cookies e Tecnologias de Rastreamento</h2>
-        
+
         <h3>4.1. Cookies em Nossos Sites</h3>
         <p>Utilizamos cookies e tecnologias similares para:</p>
         <ul>
@@ -108,16 +126,18 @@
         <ul>
             <li>Google Analytics (para análise de tráfego)</li>
             <li>Firebase Analytics (para análise de uso em aplicativos)</li>
+            <li>Google AdMob (para publicidade em aplicativos)</li>
             <li>Outras redes publicitárias que possam ser integradas aos nossos serviços</li>
         </ul>
+        <p>Para usuários no Espaço Econômico Europeu, Reino Unido e Suíça, nossos jogos exibem um formulário de consentimento do Google (UMP) antes de veicular anúncios. A escolha pode ser revisada ou revogada a qualquer momento nas configurações do jogo, em <strong>Opções de Privacidade</strong>.</p>
 
         <h2>5. Compartilhamento de Dados com Terceiros</h2>
         <p>Podemos compartilhar suas informações pessoais nas seguintes situações:</p>
-        
+
         <h3>5.1. Provedores de Serviços</h3>
         <p>Compartilhamos dados com empresas terceirizadas que nos auxiliam a operar nossos serviços, incluindo:</p>
         <ul>
-            <li><strong>Google:</strong> Para serviços de publicidade (AdSense), análise (Analytics), hospedagem e infraestrutura.</li>
+            <li><strong>Google:</strong> Para serviços de publicidade (AdSense, AdMob), análise (Analytics, Firebase), hospedagem e infraestrutura.</li>
             <li><strong>Lojas de aplicativos:</strong> Google Play Store e Apple App Store para distribuição de aplicativos e processamento de pagamentos (quando aplicável).</li>
             <li><strong>Provedores de análise:</strong> Para análise de uso e desempenho dos nossos serviços.</li>
         </ul>
@@ -152,7 +172,7 @@
 
         <h2>8. Seus Direitos (LGPD)</h2>
         <p>De acordo com a LGPD, você possui os seguintes direitos em relação aos seus dados pessoais:</p>
-        
+
         <h3>8.1. Direitos Disponíveis</h3>
         <ul>
             <li><strong>Confirmação e acesso:</strong> Confirmar se tratamos seus dados pessoais e acessar essas informações.</li>
@@ -168,8 +188,8 @@
         <h3>8.2. Como Exercer Seus Direitos</h3>
         <p>Para exercer qualquer um desses direitos, entre em contato conosco através de:</p>
         <ul>
-            <li><strong>E-mail:</strong> Entre em contato através do domínio <strong>atenciolabs.com</strong></li>
-            <li><strong>Identificação:</strong> Será necessário fornecer informações que permitam sua identificação para processar sua solicitação.</li>
+            <li><strong>E-mail:</strong> <a href="mailto:atenciolabs@gmail.com">atenciolabs@gmail.com</a></li>
+            <li><strong>Identificação:</strong> Será necessário fornecer informações que permitam sua identificação para processar sua solicitação. Como os dados coletados pelos jogos são anônimos (vinculados a identificadores do aparelho), podemos solicitar o ID de publicidade do dispositivo, que pode ser redefinido em <em>Configurações → Privacidade → Anúncios</em> no Android.</li>
         </ul>
         <p>Responderemos sua solicitação em até <strong>15 (quinze) dias corridos</strong>, conforme previsto na LGPD.</p>
 
@@ -183,6 +203,7 @@
         <ul>
             <li><strong>Armazenamento:</strong> Para salvar progresso do jogo e configurações localmente.</li>
             <li><strong>Internet:</strong> Para exibir anúncios, sincronizar dados e melhorar a experiência.</li>
+            <li><strong>Notificações:</strong> Para lembretes de jogo agendados localmente, quando autorizadas por você.</li>
             <li><strong>Identificadores de publicidade:</strong> Para personalização de anúncios (você pode desativar nas configurações do dispositivo).</li>
         </ul>
         <p>Você pode gerenciar essas permissões a qualquer momento através das configurações do seu dispositivo. Algumas funcionalidades podem ficar limitadas caso você revogue certas permissões.</p>
@@ -216,13 +237,13 @@
         </ul>
 
         <h2>14. Encarregado de Proteção de Dados (DPO)</h2>
-        <p>Para questões relacionadas ao tratamento de dados pessoais e exercício de direitos, você pode entrar em contato conosco através do domínio <strong>atenciolabs.com</strong>. Responderemos suas solicitações no prazo legal estabelecido.</p>
+        <p>Para questões relacionadas ao tratamento de dados pessoais e exercício de direitos, você pode entrar em contato conosco pelo e-mail <a href="mailto:atenciolabs@gmail.com">atenciolabs@gmail.com</a>. Responderemos suas solicitações no prazo legal estabelecido.</p>
 
         <h2>15. Contato</h2>
         <p>Se você tiver dúvidas, preocupações ou solicitações relacionadas a esta política de privacidade ou ao tratamento de seus dados pessoais, entre em contato conosco:</p>
         <ul>
             <li><strong>Website:</strong> <a href="https://atenciolabs.com">atenciolabs.com</a></li>
-            <li><strong>E-mail:</strong> Através do formulário de contato em nosso site</li>
+            <li><strong>E-mail:</strong> <a href="mailto:atenciolabs@gmail.com">atenciolabs@gmail.com</a></li>
         </ul>
 
         <div class="highlight-box">
@@ -230,13 +251,243 @@
         </div>
 
         <footer>
-            <p><strong>Esta política é efetiva a partir de Janeiro de 2026.</strong></p>
+            <p><strong>Esta política é efetiva a partir de Novembro de 2026.</strong></p>
             <p>© 2026 Atencio Labs - Todos os direitos reservados.</p>
             <p style="margin-top: 15px; font-size: 0.9em;">
-                <a href="https://atenciolabs.com">Início</a> | 
+                <a href="https://atenciolabs.com">Início</a> |
                 <a href="/privacidade.html">Política de Privacidade</a>
             </p>
         </footer>
+        </section>
+
+        <hr class="lang-sep">
+
+        <!-- ===================== ENGLISH ===================== -->
+        <section id="en" lang="en">
+        <h1>Privacy Policy</h1>
+        <p><strong>Last updated:</strong> November 2026</p>
+
+        <p>Your privacy matters to us. It is <strong>Atencio Labs</strong> policy to respect your privacy regarding any information we may collect through our website <a href="https://atenciolabs.com">atenciolabs.com</a>, our apps and games available in app stores (Google Play Store and Apple App Store), and other services we operate.</p>
+
+        <p>This privacy policy describes how we collect, use, store, and protect your personal information, in compliance with the <strong>Brazilian General Data Protection Law (LGPD - Law No. 13.709/2018)</strong> and other applicable legislation, including the GDPR where it applies.</p>
+
+        <h2>1. Information We Collect</h2>
+
+        <h3>1.1. Information Collected on Our Websites</h3>
+        <p>When you visit our website, we may collect the following information:</p>
+        <ul>
+            <li><strong>Browsing data:</strong> IP address, browser type, operating system, pages visited, time on page, referral source.</li>
+            <li><strong>Cookies and similar technologies:</strong> We use cookies to improve your experience, analyze site usage, and personalize content.</li>
+            <li><strong>Voluntarily provided data:</strong> If you contact us, we collect the information you provide (name, email, message).</li>
+        </ul>
+
+        <h3>1.2. Information Collected in Our Mobile Apps</h3>
+        <p>When you use our apps and games from app stores, we may collect:</p>
+        <ul>
+            <li><strong>Device identifiers:</strong> Device ID, advertising ID (IDFA for iOS, GAID for Android), app set ID.</li>
+            <li><strong>Technical information:</strong> Device model, operating system, app version, language, time zone.</li>
+            <li><strong>Usage data:</strong> Scores, levels reached, play time, features used, game progress.</li>
+            <li><strong>Performance data:</strong> Crash, error, and app performance information.</li>
+            <li><strong>Approximate location:</strong> Estimated from the IP address by the ads and analytics SDKs.</li>
+            <li><strong>Device permissions:</strong> We only request permissions required for the app to work. You can manage them in your device settings.</li>
+        </ul>
+
+        <p>Our games specifically use the following Google SDKs, which collect and share data under the policies of the respective services:</p>
+        <ul>
+            <li><strong>Google Mobile Ads SDK / AdMob:</strong> ad serving — collects and shares advertising ID, IP address, ad interactions, and diagnostic information, per the <a href="https://developers.google.com/admob/android/play-data-disclosure" target="_blank" rel="noopener noreferrer">official SDK disclosure</a>;</li>
+            <li><strong>Google Analytics for Firebase:</strong> anonymous usage statistics (screens, sessions, game events, and in-app purchase events), per the <a href="https://support.google.com/analytics/answer/11582702" target="_blank" rel="noopener noreferrer">official disclosure</a>;</li>
+            <li><strong>Google Play Billing:</strong> in-app purchase processing — payment details (card, banking data) are handled entirely by Google Play and never reach us.</li>
+        </ul>
+
+        <div class="highlight-box">
+            <strong>Important:</strong> Our apps do not collect sensitive information such as real-time GPS location, contacts, messages, or photos without your explicit consent. Our games do not require an account and do not collect your name or email. Progress and settings are stored only on your device.
+        </div>
+
+        <h2>2. Purpose of Data Collection and Use</h2>
+        <p>We use your personal information for the following purposes:</p>
+        <ul>
+            <li><strong>Service delivery:</strong> Provide, maintain, and improve our websites, apps, and games.</li>
+            <li><strong>Personalization:</strong> Adapt content and experience to your preferences.</li>
+            <li><strong>Analytics and statistics:</strong> Understand how our services are used to improve features and fix problems.</li>
+            <li><strong>Advertising:</strong> Display relevant ads through Google AdSense, Google AdMob, and other ad networks.</li>
+            <li><strong>Communication:</strong> Answer your requests, questions, and provide customer support.</li>
+            <li><strong>Security:</strong> Prevent fraud, abuse, and ensure the security of our services.</li>
+            <li><strong>Legal compliance:</strong> Meet applicable legal and regulatory obligations.</li>
+        </ul>
+
+        <h2>3. Legal Basis for Data Processing (LGPD/GDPR)</h2>
+        <p>Your personal data is processed under the following legal bases provided by the LGPD and, where applicable, the GDPR:</p>
+        <ul>
+            <li><strong>Consent:</strong> When you provide explicit consent for data processing.</li>
+            <li><strong>Contract performance:</strong> To fulfill obligations arising from your use of our services.</li>
+            <li><strong>Legitimate interest:</strong> To improve our services, ensure security, and prevent fraud.</li>
+            <li><strong>Legal obligation:</strong> To meet legal and regulatory requirements.</li>
+        </ul>
+
+        <h2>4. Cookies and Tracking Technologies</h2>
+
+        <h3>4.1. Cookies on Our Websites</h3>
+        <p>We use cookies and similar technologies to:</p>
+        <ul>
+            <li>Improve functionality and user experience.</li>
+            <li>Analyze traffic and usage patterns.</li>
+            <li>Personalize content and ads.</li>
+            <li>Remember your preferences and settings.</li>
+        </ul>
+
+        <h3>4.2. Google AdSense</h3>
+        <p>This website uses <strong>Google AdSense</strong> to serve ads. Google uses cookies (including the DART cookie) and similar technologies to:</p>
+        <ul>
+            <li>Show ads based on your previous visits to our site or other sites on the internet.</li>
+            <li>Measure ad effectiveness and personalize advertising content.</li>
+            <li>Provide advertising-related features and services.</li>
+        </ul>
+        <p>You can:</p>
+        <ul>
+            <li>Disable personalized advertising by visiting <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener noreferrer">Google Ads Settings</a>.</li>
+            <li>Manage cookies through your browser settings.</li>
+            <li>Opt out of personalized ads in your device settings (for apps).</li>
+        </ul>
+        <p>For more information on how Google uses collected data, see the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.</p>
+
+        <h3>4.3. Other Third-Party Services</h3>
+        <p>We may also use other analytics and advertising services, such as:</p>
+        <ul>
+            <li>Google Analytics (for traffic analysis)</li>
+            <li>Firebase Analytics (for in-app usage analysis)</li>
+            <li>Google AdMob (for in-app advertising)</li>
+            <li>Other ad networks that may be integrated into our services</li>
+        </ul>
+        <p>For users in the European Economic Area, United Kingdom, and Switzerland, our games display a Google consent form (UMP) before serving ads. The choice can be reviewed or withdrawn at any time in the game settings, under <strong>Privacy Options</strong>.</p>
+
+        <h2>5. Data Sharing with Third Parties</h2>
+        <p>We may share your personal information in the following situations:</p>
+
+        <h3>5.1. Service Providers</h3>
+        <p>We share data with third-party companies that help us operate our services, including:</p>
+        <ul>
+            <li><strong>Google:</strong> For advertising services (AdSense, AdMob), analytics (Analytics, Firebase), hosting, and infrastructure.</li>
+            <li><strong>App stores:</strong> Google Play Store and Apple App Store for app distribution and payment processing (where applicable).</li>
+            <li><strong>Analytics providers:</strong> For usage and performance analysis of our services.</li>
+        </ul>
+        <p>These providers are contractually required to protect your information and use it only for the specified purposes.</p>
+
+        <h3>5.2. International Data Transfers</h3>
+        <p>Some of our service providers are located outside Brazil. By using our services, you consent to the transfer of your data to those countries, which have compatible data protection legislation or offer adequate protection safeguards.</p>
+
+        <h3>5.3. Legal Requirements</h3>
+        <p>We may disclose information if required by law, court order, or legal process, or to protect our rights, property, or safety, as well as that of our users.</p>
+
+        <h2>6. Data Retention</h2>
+        <p>We retain your personal information only for as long as necessary to:</p>
+        <ul>
+            <li>Fulfill the purposes described in this policy.</li>
+            <li>Meet legal, contractual, and regulatory obligations.</li>
+            <li>Resolve disputes and enforce our agreements.</li>
+        </ul>
+        <p>After the retention period ends, data is securely deleted or anonymized, except where retention is required by law.</p>
+        <p>For data collected by cookies and similar technologies, we apply retention periods according to the policies of the respective services (generally up to 26 months).</p>
+
+        <h2>7. Data Security</h2>
+        <p>We implement appropriate technical and organizational security measures to protect your personal information against unauthorized access, alteration, disclosure, or destruction, including:</p>
+        <ul>
+            <li>Encryption of data in transit (HTTPS/SSL).</li>
+            <li>Restricted access controls and authentication.</li>
+            <li>Regular security monitoring and system updates.</li>
+            <li>Regular backups and disaster recovery plans.</li>
+            <li>Team training on data protection.</li>
+        </ul>
+        <p>However, no method of internet transmission or electronic storage is 100% secure. While we strive to protect your information, we cannot guarantee absolute security.</p>
+
+        <h2>8. Your Rights (GDPR and LGPD)</h2>
+        <p>Under the LGPD and, where applicable, the GDPR, you have the following rights regarding your personal data:</p>
+
+        <h3>8.1. Available Rights</h3>
+        <ul>
+            <li><strong>Confirmation and access:</strong> Confirm whether we process your personal data and access that information.</li>
+            <li><strong>Correction:</strong> Request correction of incomplete, inaccurate, or outdated data.</li>
+            <li><strong>Anonymization, blocking, or deletion:</strong> Request deletion of unnecessary, excessive, or non-compliant data.</li>
+            <li><strong>Portability:</strong> Receive your data in a structured, interoperable format.</li>
+            <li><strong>Deletion:</strong> Request deletion of data processed based on your consent.</li>
+            <li><strong>Sharing information:</strong> Obtain information about public and private entities with which we share data.</li>
+            <li><strong>Consent withdrawal:</strong> Withdraw your consent at any time.</li>
+            <li><strong>Review of automated decisions:</strong> Request review of decisions made solely on the basis of automated processing.</li>
+        </ul>
+
+        <h3>8.2. How to Exercise Your Rights</h3>
+        <p>To exercise any of these rights, contact us through:</p>
+        <ul>
+            <li><strong>Email:</strong> <a href="mailto:atenciolabs@gmail.com">atenciolabs@gmail.com</a></li>
+            <li><strong>Identification:</strong> You will need to provide information that allows us to identify you to process your request. Because the data collected by our games is anonymous (tied to device identifiers), we may ask for your device's advertising ID, which can be reset in <em>Settings → Privacy → Ads</em> on Android.</li>
+        </ul>
+        <p>We will respond to your request within <strong>15 (fifteen) calendar days</strong>, as required by the LGPD.</p>
+
+        <h2>9. Children's Privacy</h2>
+        <p>Our services are not directed at children under 13. We do not knowingly collect personal information from children under 13 without parental or legal guardian consent.</p>
+        <p>If we become aware that we have collected data from a child under 13 without appropriate consent, we will take steps to delete that information immediately.</p>
+        <p>For users between 13 and 18, we recommend that parents or guardians supervise the use of our services and educate them about the importance of not providing personal information online.</p>
+
+        <h2>10. Mobile App Permissions</h2>
+        <p>Our apps may request the following device permissions:</p>
+        <ul>
+            <li><strong>Storage:</strong> To save game progress and settings locally.</li>
+            <li><strong>Internet:</strong> To display ads, sync data, and improve the experience.</li>
+            <li><strong>Notifications:</strong> For locally scheduled game reminders, when authorized by you.</li>
+            <li><strong>Advertising identifiers:</strong> For ad personalization (you can disable this in your device settings).</li>
+        </ul>
+        <p>You can manage these permissions at any time in your device settings. Some features may be limited if you revoke certain permissions.</p>
+
+        <h2>11. Links to Third-Party Sites</h2>
+        <p>Our website and apps may contain links to external sites that are not operated by us. Please be aware that:</p>
+        <ul>
+            <li>We have no control over the content and privacy practices of those sites.</li>
+            <li>We cannot accept responsibility for their respective privacy policies.</li>
+            <li>We recommend that you read the privacy policy of every site you visit.</li>
+        </ul>
+
+        <h2>12. Changes to This Privacy Policy</h2>
+        <p>We may update this privacy policy periodically to reflect changes in our practices or for other operational, legal, or regulatory reasons.</p>
+        <p>When we make significant changes:</p>
+        <ul>
+            <li>We will update the "Last updated" date at the top of this policy.</li>
+            <li>We will notify you through our services, by email, or another appropriate means.</li>
+            <li>For mobile apps, you may be asked to review and accept the updated policy.</li>
+        </ul>
+        <p>We recommend that you review this policy periodically to stay informed about how we protect your information.</p>
+
+        <h2>13. User Commitment</h2>
+        <p>By using our services, the user agrees to:</p>
+        <ul>
+            <li>Make appropriate use of the content and information offered.</li>
+            <li>Not engage in illegal activities or activities contrary to good faith and public order.</li>
+            <li>Provide truthful and up-to-date information when requested.</li>
+            <li>Respect intellectual property rights and other third-party rights.</li>
+            <li>Not attempt to access restricted areas or compromise the security of our services.</li>
+        </ul>
+
+        <h2>14. Data Protection Officer (DPO)</h2>
+        <p>For questions related to personal data processing and exercising your rights, you can contact us at <a href="mailto:atenciolabs@gmail.com">atenciolabs@gmail.com</a>. We will respond to your requests within the established legal timeframe.</p>
+
+        <h2>15. Contact</h2>
+        <p>If you have questions, concerns, or requests related to this privacy policy or the processing of your personal data, contact us:</p>
+        <ul>
+            <li><strong>Website:</strong> <a href="https://atenciolabs.com">atenciolabs.com</a></li>
+            <li><strong>Email:</strong> <a href="mailto:atenciolabs@gmail.com">atenciolabs@gmail.com</a></li>
+        </ul>
+
+        <div class="highlight-box">
+            <strong>Important note:</strong> This privacy policy applies both to our website and to our apps and games available in app stores. By using any of our services, you agree to the terms of this policy.
+        </div>
+
+        <footer>
+            <p><strong>This policy is effective as of November 2026.</strong></p>
+            <p>© 2026 Atencio Labs - All rights reserved.</p>
+            <p style="margin-top: 15px; font-size: 0.9em;">
+                <a href="https://atenciolabs.com">Home</a> |
+                <a href="/privacidade.html">Privacy Policy</a>
+            </p>
+        </footer>
+        </section>
     </div>
 </body>
 </html>
