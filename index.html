@@ -6,442 +6,853 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="description"
-    content="Atencio Labs - Desenvolvimento de aplicativos e jogos inovadores. Conheça nossos projetos e jogos interativos.">
-  <meta name="keywords" content="Atencio Labs, desenvolvimento, jogos, aplicativos, Flutter">
+    content="Atencio Labs é um laboratório independente de software focado em jogos, aplicativos e experiências interativas. Conheça Harvest Tile, Memory Master e 15 Puzzle.">
+  <meta name="keywords"
+    content="Atencio Labs, laboratório de software, jogos, aplicativos, experiências interativas, desenvolvimento web">
   <meta name="author" content="Atencio Labs">
+  <meta name="theme-color" content="#070b1f">
+  <meta name="robots" content="index, follow">
 
-  <!-- Preconnect para recursos externos -->
-  <link rel="preconnect" href="https://pagead2.googlesyndication.com">
-  <link rel="dns-prefetch" href="https://pagead2.googlesyndication.com">
+  <link rel="canonical" href="https://atenciolabs.com/">
 
-  <!-- Favicon -->
-  <link rel="icon" href="favicon.ico" sizes="any" />
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:url" content="https://atenciolabs.com/">
+  <meta property="og:site_name" content="Atencio Labs">
+  <meta property="og:title" content="Atencio Labs | Laboratório de Software e Jogos">
+  <meta property="og:description"
+    content="Jogos, aplicativos e experimentos interativos desenvolvidos por um laboratório independente de software.">
+  <meta property="og:image" content="https://atenciolabs.com/img/atencio-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
 
-  <!-- Google Fonts -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Atencio Labs | Laboratório de Software e Jogos">
+  <meta name="twitter:description"
+    content="Jogos, aplicativos e experimentos interativos desenvolvidos por um laboratório independente de software.">
+  <meta name="twitter:image" content="https://atenciolabs.com/img/atencio-og.jpg">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@600;700;800&family=Poppins:wght@600;700;800&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Poppins:wght@600;700;800&amp;display=swap"
     rel="stylesheet">
 
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="192x192" href="img/atencio-icon-192.png">
+  <link rel="apple-touch-icon" href="img/atencio-icon-180.png">
 
-  <title>Atencio Labs | Laboratório de Jogos e Apps Inovadores</title>
+  <title>Atencio Labs | Laboratório de Software e Jogos</title>
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Atencio Labs",
+      "url": "https://atenciolabs.com/",
+      "logo": "https://atenciolabs.com/img/atencio-icon-512.png",
+      "email": "contato@atenciolabs.com",
+      "description": "Laboratório independente de software focado em jogos, aplicativos e experiências interativas.",
+      "founder": {
+        "@type": "Person",
+        "name": "Hendrix",
+        "jobTitle": "Fundador e Especialista em Sistemas Web"
+      }
+    }
+  </script>
 
   <style>
+    :root {
+      color-scheme: dark;
+      --bg: #070b1f;
+      --panel: rgba(255, 255, 255, 0.065);
+      --panel-strong: rgba(255, 255, 255, 0.095);
+      --border: rgba(255, 255, 255, 0.12);
+      --text: #f4f7ff;
+      --soft: #c8d0e9;
+      --muted: #9aa5c8;
+      --cyan: #36d9ff;
+      --pink: #ff5bc7;
+      --gradient: linear-gradient(90deg, #36d9ff, #8877ff 52%, #ff5bc7);
+      --radius: 22px;
+      --max: 1120px;
+    }
+
     * {
+      box-sizing: border-box;
       margin: 0;
       padding: 0;
-      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
     }
 
     body {
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
-      background: #0a0e27;
-      background-image:
-        radial-gradient(circle at 20% 50%, rgba(120, 119, 198, 0.1) 0%, transparent 50%),
-        radial-gradient(circle at 80% 80%, rgba(138, 43, 226, 0.1) 0%, transparent 50%),
-        radial-gradient(circle at 40% 20%, rgba(75, 0, 130, 0.1) 0%, transparent 50%);
       min-height: 100vh;
-      color: #fff;
-      padding: 40px 20px;
-      position: relative;
-      overflow-x: hidden;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 12% 5%, rgba(54, 217, 255, 0.13), transparent 30rem),
+        radial-gradient(circle at 88% 8%, rgba(255, 91, 199, 0.1), transparent 30rem),
+        var(--bg);
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      line-height: 1.6;
     }
 
-    /* Animated background lines */
     body::before {
-      content: '';
+      content: "";
       position: fixed;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      background-image:
-        linear-gradient(rgba(0, 191, 255, 0.1) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(0, 191, 255, 0.1) 1px, transparent 1px);
-      background-size: 50px 50px;
+      inset: 0;
+      z-index: -1;
       pointer-events: none;
-      opacity: 0.3;
-      z-index: 0;
+      background-image:
+        linear-gradient(rgba(102, 132, 255, 0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(102, 132, 255, 0.05) 1px, transparent 1px);
+      background-size: 54px 54px;
+      mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.8), transparent 78%);
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    a:focus-visible {
+      outline: 3px solid rgba(54, 217, 255, 0.72);
+      outline-offset: 4px;
     }
 
     .container {
-      max-width: 1200px;
-      width: 100%;
-      margin: 0 auto;
-      position: relative;
-      z-index: 1;
-      animation: fadeIn 1s ease-in;
+      width: min(var(--max), calc(100% - 40px));
+      margin-inline: auto;
     }
 
-    @keyframes fadeIn {
-      from {
-        opacity: 0;
-        transform: translateY(20px);
-      }
-
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
-    }
-
-    /* Header Section */
-    .header {
-      text-align: center;
-      margin-bottom: 60px;
-      position: relative;
-    }
-
-    .logo-container {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 15px;
-    }
-
-    .logo {
-      height: auto;
-      max-width: 100px;
-      width: 100%;
-      filter: drop-shadow(0 0 20px rgba(255, 255, 255, 0.3));
-      animation: fadeIn 1s ease-in;
-      display: block;
-    }
-
-    .tagline {
-      font-size: 1.1rem;
-      opacity: 0.95;
-      font-weight: 300;
-      color: rgba(255, 255, 255, 0.9);
-    }
-
-    /* Connection lines */
-    .connection-line {
-      position: absolute;
-      background: linear-gradient(90deg, transparent, rgba(0, 191, 255, 0.4), transparent);
-      height: 2px;
-      z-index: 0;
-      animation: pulse 2s ease-in-out infinite;
-    }
-
-    .connection-line::before,
-    .connection-line::after {
-      content: '';
-      position: absolute;
-      width: 8px;
-      height: 8px;
-      background: rgba(0, 191, 255, 0.8);
-      border-radius: 50%;
-      top: 50%;
-      transform: translateY(-50%);
-      box-shadow: 0 0 10px rgba(0, 191, 255, 0.8);
-    }
-
-    .connection-line::before {
-      left: 0;
-    }
-
-    .connection-line::after {
-      right: 0;
-    }
-
-    .line-1 {
-      top: 180px;
-      left: 50%;
-      width: 200px;
-      transform: translateX(-50%) rotate(-10deg);
-    }
-
-    .line-2 {
-      top: 550px;
-      left: 50%;
-      width: 300px;
-      transform: translateX(-50%);
-    }
-
-    @keyframes pulse {
-
-      0%,
-      100% {
-        opacity: 0.4;
-      }
-
-      50% {
-        opacity: 0.8;
-      }
-    }
-
-    /* Games Container */
-    .games-container {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
-      gap: 40px;
-      margin-bottom: 40px;
-    }
-
-    /* Main Game Card */
-    .game-card {
-      background: rgba(138, 43, 226, 0.15);
-      backdrop-filter: blur(20px);
-      border-radius: 25px;
-      padding: 3rem;
-      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
-      border: 1px solid rgba(255, 255, 255, 0.1);
-      position: relative;
-      overflow: hidden;
-      transition: transform 0.3s ease, box-shadow 0.3s ease;
-    }
-
-    .game-card::before {
-      content: 'A';
-      position: absolute;
-      bottom: -50px;
-      right: -50px;
-      font-size: 300px;
-      font-weight: 700;
-      color: rgba(138, 43, 226, 0.1);
-      z-index: 0;
-      pointer-events: none;
-    }
-
-    .game-card-content {
-      position: relative;
-      z-index: 1;
-      text-align: center;
-    }
-
-    .game-image-container {
-      margin-bottom: 2rem;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-    }
-
-    .game-image {
-      max-width: 100%;
-      height: auto;
-      max-height: 300px;
-      border-radius: 20px;
-      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
-      filter: drop-shadow(0 0 20px rgba(138, 43, 226, 0.3));
-      transition: transform 0.3s ease, filter 0.3s ease;
-    }
-
-    .game-card:hover .game-image {
-      transform: scale(1.02);
-      filter: drop-shadow(0 0 25px rgba(138, 43, 226, 0.5));
-    }
-
-    .game-card:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 12px 40px rgba(138, 43, 226, 0.4);
-    }
-
-
-    .game-description {
-      font-size: 1.1rem;
-      margin-bottom: 2rem;
-      opacity: 0.9;
-      line-height: 1.7;
-      color: rgba(255, 255, 255, 0.95);
-      max-width: 700px;
-      margin-left: auto;
-      margin-right: auto;
-    }
-
-    .play-button {
-      display: inline-block;
-      background: linear-gradient(90deg, #00bfff 0%, #ff69b4 100%);
-      color: white;
-      padding: 1.2rem 3rem;
-      font-size: 1.2rem;
-      font-weight: 600;
-      text-decoration: none;
-      border-radius: 50px;
-      box-shadow: 0 4px 20px rgba(0, 191, 255, 0.4);
-      transition: all 0.3s ease;
-      text-transform: uppercase;
-      letter-spacing: 2px;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .play-button::before {
-      content: '';
-      position: absolute;
+    .site-header {
+      position: sticky;
       top: 0;
-      left: -100%;
+      z-index: 10;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      background: rgba(7, 11, 31, 0.8);
+      backdrop-filter: blur(18px);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 72px;
+      gap: 20px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      font-family: Poppins, Inter, sans-serif;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .brand img {
+      width: 38px;
+      height: 38px;
+      border-radius: 11px;
+      box-shadow: 0 0 22px rgba(54, 217, 255, 0.22);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .nav-links a {
+      color: var(--soft);
+      font-size: 0.93rem;
+      font-weight: 650;
+      text-decoration: none;
+    }
+
+    .nav-links a:hover {
+      color: var(--text);
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 46px;
+      padding: 0.78rem 1.15rem;
+      border: 1px solid transparent;
+      border-radius: 999px;
+      font-weight: 800;
+      line-height: 1.1;
+      text-align: center;
+      text-decoration: none;
+      transition: transform 160ms ease, background 160ms ease, border-color 160ms ease;
+    }
+
+    .button:hover {
+      transform: translateY(-1px);
+    }
+
+    .button-primary {
+      color: #06101f;
+      background: var(--gradient);
+      box-shadow: 0 12px 30px rgba(54, 217, 255, 0.16);
+    }
+
+    .button-secondary {
+      color: var(--text);
+      border-color: var(--border);
+      background: rgba(255, 255, 255, 0.055);
+    }
+
+    .button-secondary:hover {
+      border-color: rgba(54, 217, 255, 0.35);
+      background: rgba(54, 217, 255, 0.08);
+    }
+
+    .header-cta {
+      min-height: 40px;
+      padding: 0.66rem 0.95rem;
+      font-size: 0.88rem;
+    }
+
+    .cta-short {
+      display: none;
+    }
+
+    .hero {
+      padding: clamp(58px, 8vw, 104px) 0 clamp(42px, 6vw, 72px);
+    }
+
+    .hero-grid {
+      max-width: 780px;
+      text-align: center;
+    }
+
+    .eyebrow,
+    .section-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 16px;
+      color: #82e9ff;
+      font-size: 0.76rem;
+      font-weight: 800;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before,
+    .section-kicker::before {
+      content: "";
+      flex: 0 0 auto;
+      width: 26px;
+      height: 2px;
+      border-radius: 999px;
+      background: var(--gradient);
+    }
+
+    h1,
+    h2,
+    h3 {
+      font-family: Poppins, Inter, sans-serif;
+      line-height: 1.1;
+      letter-spacing: -0.04em;
+    }
+
+    h1 {
+      max-width: 720px;
+      margin-inline: auto;
+      font-size: clamp(2.45rem, 5vw, 4.25rem);
+      font-weight: 800;
+    }
+
+    h2 {
+      font-size: clamp(1.75rem, 3vw, 2.45rem);
+      font-weight: 800;
+    }
+
+    h3 {
+      font-size: 1.08rem;
+      font-weight: 750;
+    }
+
+    .gradient-text {
+      color: transparent;
+      background: var(--gradient);
+      background-clip: text;
+      -webkit-background-clip: text;
+    }
+
+    .hero-copy {
+      max-width: 620px;
+      margin: 20px auto 0;
+      color: var(--soft);
+      font-size: clamp(1rem, 1.5vw, 1.16rem);
+      line-height: 1.72;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 28px;
+    }
+
+    .stats {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 28px;
+      list-style: none;
+    }
+
+    .stats li {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      min-height: 38px;
+      padding: 0.45rem 0.75rem;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      color: var(--muted);
+      background: rgba(255, 255, 255, 0.05);
+      font-size: 0.87rem;
+    }
+
+    .stats strong {
+      color: var(--text);
+    }
+
+    .section {
+      padding: clamp(44px, 6vw, 76px) 0;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: 24px;
+    }
+
+    .section-header p:not(.section-kicker) {
+      max-width: 520px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .project-card,
+    .service-card,
+    .about-panel,
+    .contact-panel {
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: linear-gradient(180deg, var(--panel-strong), var(--panel));
+      box-shadow: 0 16px 42px rgba(0, 0, 0, 0.18);
+      backdrop-filter: blur(14px);
+    }
+
+    .project-card {
+      padding: 18px;
+    }
+
+    .project-card-featured {
+      display: grid;
+      grid-column: 1 / -1;
+      grid-template-columns: minmax(0, 1fr) 176px;
+      align-items: center;
+      gap: clamp(18px, 4vw, 34px);
+      overflow: hidden;
+    }
+
+    .project-card-featured p {
+      max-width: 620px;
+      min-height: auto;
+    }
+
+    .project-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-top: 14px;
+    }
+
+    .project-actions .project-link {
+      margin-top: 0;
+    }
+
+    .short-frame {
+      overflow: hidden;
+      width: 176px;
+      aspect-ratio: 9 / 16;
+      border: 1px solid rgba(255, 255, 255, 0.13);
+      border-radius: 20px;
+      background: #000;
+      box-shadow: 0 14px 34px rgba(0, 0, 0, 0.28);
+      justify-self: end;
+    }
+
+    .short-frame iframe {
+      display: block;
       width: 100%;
       height: 100%;
-      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
-      transition: left 0.5s;
+      border: 0;
     }
 
-    .play-button:hover::before {
-      left: 100%;
+    .project-top {
+      display: flex;
+      align-items: center;
+      gap: clamp(14px, 1.8vw, 20px);
+      margin-bottom: 16px;
     }
 
-    .play-button:hover {
-      transform: scale(1.05);
-      box-shadow: 0 6px 25px rgba(0, 191, 255, 0.6);
+    .project-top img {
+      width: clamp(84px, 9vw, 128px);
+      height: clamp(84px, 9vw, 128px);
+      flex: 0 0 auto;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: clamp(18px, 2vw, 26px);
+      object-fit: cover;
+      box-shadow:
+        0 14px 32px rgba(0, 0, 0, 0.3),
+        0 0 28px rgba(54, 217, 255, 0.12);
     }
 
-    .play-button:active {
-      transform: scale(0.98);
+    .project-card-featured .project-top img {
+      width: clamp(100px, 12vw, 168px);
+      height: clamp(100px, 12vw, 168px);
+      border-radius: clamp(22px, 2.6vw, 34px);
+      box-shadow:
+        0 18px 38px rgba(0, 0, 0, 0.34),
+        0 0 34px rgba(136, 119, 255, 0.18);
     }
 
-    .footer {
-      margin-top: 4rem;
+    .project-meta {
+      display: block;
+      margin-bottom: 4px;
+      color: #82e9ff;
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .project-card p {
+      min-height: 76px;
+      color: var(--soft);
+      font-size: 0.92rem;
+      line-height: 1.6;
+    }
+
+    .project-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      margin-top: 14px;
+      color: #8feaff;
+      font-size: 0.92rem;
+      font-weight: 800;
+      text-decoration: none;
+    }
+
+    .project-link::after {
+      content: "→";
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .service-card {
+      padding: 20px;
+    }
+
+    .service-card h3 {
+      margin-bottom: 8px;
+    }
+
+    .service-card p {
+      color: var(--muted);
+      font-size: 0.91rem;
+      line-height: 1.58;
+    }
+
+    .about-panel {
+      display: grid;
+      grid-template-columns: minmax(240px, 40%) minmax(0, 1fr);
+      align-items: center;
+      gap: clamp(22px, 3vw, 34px);
+      padding: clamp(22px, 4vw, 34px);
+    }
+
+    .about-photo {
+      width: 100%;
+      height: auto;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 24px;
+      object-fit: cover;
+      box-shadow:
+        0 16px 36px rgba(0, 0, 0, 0.28),
+        0 0 28px rgba(54, 217, 255, 0.1);
+    }
+
+    .about-panel h2 {
+      margin-bottom: 10px;
+    }
+
+    .about-panel p {
+      max-width: 850px;
+      color: var(--soft);
+      font-size: 0.98rem;
+      line-height: 1.7;
+    }
+
+    .contact-section {
+      padding-bottom: clamp(56px, 8vw, 92px);
+    }
+
+    .contact-panel {
+      padding: clamp(28px, 5vw, 46px);
       text-align: center;
-      opacity: 0.8;
-      font-size: 0.9rem;
-      color: rgba(255, 255, 255, 0.7);
     }
 
-    @media (max-width: 1200px) {
-      .games-container {
-        grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    .contact-panel p {
+      max-width: 560px;
+      margin: 14px auto 24px;
+      color: var(--soft);
+    }
+
+    .contact-email {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 0.82rem 1.2rem;
+      border-radius: 999px;
+      color: #06101f;
+      background: var(--gradient);
+      font-weight: 850;
+      text-decoration: none;
+    }
+
+    .site-footer {
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 24px 0;
+    }
+
+    .footer-inner a {
+      color: var(--soft);
+      font-weight: 650;
+      text-decoration: none;
+    }
+
+    @media (max-width: 980px) {
+      .projects-grid,
+      .services-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
       }
     }
 
-    @media (max-width: 968px) {
-      .logo {
-        font-size: 2.5rem;
+    @media (max-width: 800px) {
+      .section-header {
+        display: block;
       }
 
-      .connection-line {
+      .section-header p:not(.section-kicker) {
+        margin-top: 10px;
+      }
+    }
+
+    @media (max-width: 700px) {
+      .container {
+        width: min(100% - 28px, var(--max));
+      }
+
+      .nav-links {
         display: none;
       }
 
-      .games-container {
+      .header-cta {
+        min-height: 38px;
+        padding: 0.6rem 0.82rem;
+        font-size: 0.82rem;
+      }
+
+      .cta-full {
+        display: none;
+      }
+
+      .cta-short {
+        display: inline;
+      }
+
+      .projects-grid,
+      .services-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .project-card p {
+        min-height: auto;
+      }
+
+      .project-card-featured {
         grid-template-columns: 1fr;
-        gap: 30px;
+      }
+
+      .short-frame {
+        justify-self: center;
+        width: min(176px, 100%);
       }
     }
 
-    @media (max-width: 768px) {
-      .games-container {
-        gap: 25px;
+    @media (max-width: 520px) {
+      .hero-actions {
+        flex-direction: column;
       }
 
-      .game-card {
-        padding: 1.5rem 1.5rem;
+      .hero-actions .button {
+        width: 100%;
       }
 
-      .game-image-container {
-        margin-bottom: 1rem;
+      .stats {
+        display: grid;
+        grid-template-columns: 1fr;
       }
 
-      .game-description {
-        font-size: 0.9rem;
-        margin-bottom: 1.2rem;
-        line-height: 1.5;
+      .stats li {
+        justify-content: center;
       }
 
-      .play-button {
-        padding: 0.85rem 2rem;
-        font-size: 0.95rem;
+      .about-panel {
+        grid-template-columns: 1fr;
       }
 
-      .game-image {
-        max-height: 160px;
+      .footer-inner {
+        flex-direction: column;
+        align-items: flex-start;
       }
     }
 
-    @media (max-width: 480px) {
-      body {
-        padding: 20px 15px;
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
       }
 
-      .games-container {
-        gap: 20px;
-      }
-
-      .game-card {
-        padding: 1.2rem 1rem;
-      }
-
-      .game-image-container {
-        margin-bottom: 0.8rem;
-      }
-
-      .game-description {
-        font-size: 0.85rem;
-        margin-bottom: 1rem;
-      }
-
-      .play-button {
-        padding: 0.75rem 1.8rem;
-        font-size: 0.9rem;
-      }
-
-      .game-image {
-        max-height: 140px;
+      *,
+      *::before,
+      *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
       }
     }
   </style>
 </head>
 
 <body>
-  <div class="connection-line line-1"></div>
-  <div class="connection-line line-2"></div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Atencio Labs - voltar ao início">
+        <img src="img/atencio-icon.webp" width="512" height="512" alt="" aria-hidden="true">
+        <span>Atencio Labs</span>
+      </a>
 
-  <div class="container">
-    <header class="header">
-      <div class="logo-container">
-        <img src="img/logo.webp" alt="Atencio Labs" class="logo">
-      </div>
-      <p class="tagline">Laboratórios de aplicativos e jogos. Teste e seja testado!</p>
-    </header>
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#projetos">Projetos</a>
+        <a href="#laboratorio">Laboratório</a>
+        <a href="#lideranca">Sobre</a>
+      </nav>
 
-    <div class="games-container">
-      <div class="game-card">
-        <div class="game-card-content">
-          <div class="game-image-container">
-            <img src="https://atenciolabs.com/img/harvest-tile.webp" alt="Harvest Tile" class="game-image">
-          </div>
-          <p class="game-description">
-            Um puzzle relaxante de combinar 3 peças iguais. Planeje cada jogada em tabuleiros
-            com camadas, gerencie os 7 espaços da bandeja e limpe o tabuleiro no seu ritmo.
-          </p>
-          <a href="https://play.google.com/store/apps/details?id=com.atenciolabs.harvesttile"
-            class="play-button" target="_blank" rel="noopener">BAIXAR NA PLAY STORE</a>
-        </div>
-      </div>
-
-      <div class="game-card">
-        <div class="game-card-content">
-          <div class="game-image-container">
-            <img src="https://atenciolabs.com/memory-master/game.webp" alt="Memory Master" class="game-image">
-          </div>
-          <p class="game-description">
-            Treine seu cérebro nesse laboratório. Melhore sua retenção visual e aumente seu QI com desafios
-            progressivos. Ou então simplesmente relaxe com o modo casual.
-          </p>
-          <a href="https://atenciolabs.com/memory-master/" class="play-button">JOGAR AGORA</a>
-        </div>
-      </div>
-
-      <div class="game-card">
-        <div class="game-card-content">
-          <div class="game-image-container">
-            <img src="https://atenciolabs.com/15-puzzle/game.webp" alt="15 Puzzle" class="game-image">
-          </div>
-          <p class="game-description">
-            Clássico jogo de quebra-cabeça. Com tabuleiros de 3x3, 4x4, 5x5 e 6x6. Ou então utilize uma imagem
-            personalizada para se divertir.
-          </p>
-          <a href="https://atenciolabs.com/15-puzzle/" class="play-button">JOGAR AGORA</a>
-        </div>
-      </div>
+      <a class="button button-secondary header-cta"
+        href="mailto:contato@atenciolabs.com?subject=Contato%20com%20a%20Atencio%20Labs"><span
+          class="cta-full">Falar com o lab</span><span class="cta-short">Contato</span></a>
     </div>
+  </header>
 
-    <div class="footer">
-      <p>&copy; 2026 Atencio Labs. Todos os direitos reservados. — <a href="/privacidade.html">Política de
-          Privacidade</a></p>
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <p class="eyebrow"><span>Laboratório de software</span></p>
+        <h1 id="hero-title">Criamos
+          <span class="gradient-text">jogos e experiências digitais.</span>
+        </h1>
+        <p class="hero-copy">
+          A Atencio Labs é um laboratório independente de software focado em jogos, aplicativos e experimentos
+          interativos.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projetos">Ver jogos</a>
+          <a class="button button-secondary"
+            href="mailto:contato@atenciolabs.com?subject=Contato%20com%20a%20Atencio%20Labs">Falar com o laboratório</a>
+        </div>
+
+        <ul class="stats" aria-label="Resumo do laboratório">
+          <li><strong>16+</strong> anos de software</li>
+          <li><strong>10+</strong> anos de liderança</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="projetos" aria-labelledby="projetos-title">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker"><span>Últimos projetos públicos</span></p>
+            <h2 id="projetos-title">Jogos em produção</h2>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card project-card-featured">
+            <div>
+              <div class="project-top">
+                <img src="img/harvest-tile.webp" width="768" height="768" alt="Ícone do jogo Harvest Tile" loading="lazy">
+                <div>
+                  <span class="project-meta">Mobile • Google Play</span>
+                  <h3>Harvest Tile</h3>
+                </div>
+              </div>
+              <p>Puzzle casual de combinar peças, com tabuleiros em camadas e ritmo relaxado.</p>
+              <div class="project-actions">
+                <a class="project-link" href="https://play.google.com/store/apps/details?id=com.atenciolabs.harvesttile"
+                  target="_blank" rel="noopener" aria-label="Baixar Harvest Tile na Google Play">Baixar</a>
+                <a class="project-link" href="https://www.youtube.com/shorts/cWnBzhImhrg" target="_blank"
+                  rel="noopener" aria-label="Assistir ao Short de Harvest Tile no YouTube">YouTube</a>
+              </div>
+            </div>
+            <div class="short-frame">
+              <iframe width="426" height="833"
+                src="https://www.youtube.com/embed/cWnBzhImhrg?autoplay=1&amp;mute=1&amp;loop=1&amp;playlist=cWnBzhImhrg&amp;playsinline=1&amp;rel=0&amp;modestbranding=1"
+                title="Harvest Tile: Combine &amp; Relax"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <img src="img/memory-master.webp" width="992" height="1072" alt="Ícone do jogo Memory Master"
+                loading="lazy">
+              <div>
+                <span class="project-meta">Web • Puzzle</span>
+                <h3>Memory Master</h3>
+              </div>
+            </div>
+            <p>Jogo de memória visual com desafios progressivos e modo casual.</p>
+            <a class="project-link" href="https://atenciolabs.com/memory-master/" aria-label="Jogar Memory Master">Jogar</a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <img src="img/15-puzzle.webp" width="1024" height="1024" alt="Ícone do jogo 15 Puzzle" loading="lazy">
+              <div>
+                <span class="project-meta">Web • Clássico</span>
+                <h3>15 Puzzle</h3>
+              </div>
+            </div>
+            <p>Quebra-cabeça clássico com vários tamanhos de tabuleiro e imagem personalizada.</p>
+            <a class="project-link" href="https://atenciolabs.com/15-puzzle/" aria-label="Jogar 15 Puzzle">Jogar</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="laboratorio" aria-labelledby="laboratorio-title">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker"><span>O laboratório</span></p>
+            <h2 id="laboratorio-title">O que experimentamos</h2>
+          </div>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <h3>Jogos casuais</h3>
+            <p>Puzzles, memória e mecânicas simples com profundidade progressiva.</p>
+          </article>
+          <article class="service-card">
+            <h3>Experiências web</h3>
+            <p>Jogos e produtos interativos que rodam direto no navegador.</p>
+          </article>
+          <article class="service-card">
+            <h3>Apps e protótipos</h3>
+            <p>Validação rápida de ideias para mobile, web e novos formatos.</p>
+          </article>
+          <article class="service-card">
+            <h3>Retenção e monetização</h3>
+            <p>Experimentos de progressão, experiência do usuário e sustentabilidade.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="lideranca" aria-labelledby="lideranca-title">
+      <div class="container">
+        <div class="about-panel">
+          <img class="about-photo" src="img/dhiego-atencio-palestra.webp" width="804" height="536"
+            alt="Hendrix apresentando em um evento" loading="lazy">
+          <div>
+            <p class="section-kicker"><span>Quem está por trás</span></p>
+            <h2 id="lideranca-title">Hendrix</h2>
+            <p>
+              Especialista em sistemas web com mais de 16 anos de experiência, vivência internacional e mais de
+              10 anos em liderança técnica. Na Atencio Labs, usa essa base para criar jogos, aplicativos e
+              experimentos digitais.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contato" aria-labelledby="contato-title">
+      <div class="container">
+        <div class="contact-panel">
+          <p class="section-kicker"><span>Contato</span></p>
+          <h2 id="contato-title">Quer falar com o laboratório?</h2>
+          <p>Feedback, parcerias, ideias de experimentos e consultoria sobre carreira são bem-vindos.</p>
+          <a class="contact-email"
+            href="mailto:contato@atenciolabs.com?subject=Contato%20com%20a%20Atencio%20Labs">contato@atenciolabs.com</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Atencio Labs. Todos os direitos reservados.</p>
+      <a href="/privacidade.html">Política de Privacidade</a>
     </div>
-  </div>
+  </footer>
 </body>
 
 </html>
